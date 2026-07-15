@@ -1,0 +1,18 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "KeyVaultName": "kv-product-issues-prod",
+    "SharePoint__TenantId": "YOUR_TENANT_ID_GUID",
+    "SharePoint__ClientId": "YOUR_CLIENT_ID_GUID",
+    "SharePoint__ClientSecret": "YOUR_LOCAL_CLIENT_SECRET_FOR_DEV",
+    "SharePoint__SiteId": "YOUR_SHAREPOINT_SITE_ID",
+    "SharePoint__ListId": "YOUR_SHAREPOINT_LIST_ID",
+    "SharePoint__SharePointUrl": "https://yourtenant.sharepoint.com"
+  },
+  "Host": {
+    "CORS": "*",
+    "CORSCredentials": false
+  }
+}

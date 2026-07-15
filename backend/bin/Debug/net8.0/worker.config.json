@@ -1,0 +1,10 @@
+{
+  "description": {
+    "language": "dotnet-isolated",
+    "extensions": [ ".dll" ],
+    "defaultExecutablePath": "dotnet",
+    "defaultWorkerPath": "ProductIssuePortal.dll",
+    "workerIndexing": "true",
+    "canUsePlaceholder": true
+  }
+}

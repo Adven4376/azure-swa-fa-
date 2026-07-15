@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp 
+  xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" 
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" 
+  xmlns:mailappor="http://schemas.microsoft.com/office/mailappversionoverrides/1.0" 
+  xsi:type="MailApp">
+  
+  <!-- Unique Identifier for the Outlook Add-in (GUID) -->
+  <Id>ef9a15cd-4f51-4171-87ab-0bb84f59048a</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Enterprise IT</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+  <DisplayName DefaultValue="Product Issue Portal" />
+  <Description DefaultValue="Allows reporting product issues directly to SharePoint from Outlook." />
+  
+  <!-- Visual Branding Elements -->
+  <!-- IMPORTANT: Replace <YOUR_STATIC_WEB_APP_URL> with your actual Azure Static Web App URL -->
+  <IconUrl DefaultValue="https://<YOUR_STATIC_WEB_APP_URL>/assets/icon-32.png" />
+  <HighResolutionIconUrl DefaultValue="https://<YOUR_STATIC_WEB_APP_URL>/assets/icon-80.png" />
+  
+  <!-- Hosts compatible with this add-in -->
+  <Hosts>
+    <Host Name="Mailbox" />
+  </Hosts>
+  
+  <!-- Minimum Requirements for Office.js API support -->
+  <Requirements>
+    <Sets>
+      <Set Name="Mailbox" MinVersion="1.8" />
+    </Sets>
+  </Requirements>
+  
+  <!-- Web pages loaded inside the Outlook sidebar (taskpane) -->
+  <FormSettings>
+    <Form xsi:type="ItemRead">
+      <DesktopSettings>
+        <!-- The SourceLocation specifies the URL of the page loaded in the task pane -->
+        <!-- IMPORTANT: Replace <YOUR_STATIC_WEB_APP_URL> with your actual Azure Static Web App URL -->
+        <SourceLocation DefaultValue="https://<YOUR_STATIC_WEB_APP_URL>/index.html" />
+        <RequestedHeight>250</RequestedHeight>
+      </DesktopSettings>
+    </Form>
+  </FormSettings>
+  
+  <!-- Permission required to access email body text and attachment contents -->
+  <Permissions>ReadItem</Permissions>
+  
+  <!-- Activation Rule: Display the add-in when reading any email message -->
+  <Rule xsi:type="RuleCollection" Mode="Or">
+    <Rule xsi:type="ItemIs" ItemType="Message" />
+  </Rule>
+  
+  <DisableEntityHighlighting>false</DisableEntityHighlighting>
+</OfficeApp>
