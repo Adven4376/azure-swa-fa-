@@ -1,0 +1,5 @@
+- [x] Include Office.js script in index.html
+- [x] Update app.js to initialize Office.js and extract email metadata
+- [x] Update app.js to fetch email attachments and parse them into File objects
+- [x] Create manifest.xml with configuration placeholders
+- [x] Verify changes
